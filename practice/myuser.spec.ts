@@ -25,6 +25,7 @@ test("Add new user", async ({ page }) => {
 
 // await txtBirthDate.click();
 // await page.pause();
+    //classic dropdown, option deoya
     await page.getByRole("combobox").nth(1).selectOption("Dhaka");
     await page.getByRole("radio", { name: "Male", exact: true }).check();
     await page.getByRole("checkbox").check();
